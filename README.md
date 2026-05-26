@@ -1,7 +1,7 @@
 ## Olá 👋
 
 Meu nome é Rafael da Silva Bitencourt e estou na carreira com desenvolvimento de software há 2 anos, atuei principalmente em front-end mas também tenho conhecimentos com back-end.
-Atualmente meu foco é construir soluções de ponta a ponta com IA engenering, visando valor e qualidade nas minhas entregas.
+Atualmente meu foco é construir soluções de ponta a ponta com agentic AI engineering, visando valor e qualidade nas minhas entregas.
 
 Minha Stack é baseada em Javascript/Typescript e NodeJS.
 
